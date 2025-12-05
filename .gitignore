@@ -1,0 +1,16 @@
+# 1. Dati di Input e Modello Addestrato (TROPPO GRANDI)
+app_data.xlsx                  # Il file Excel originale con tutti i dati
+app_data.xlsx - All cases.csv
+app_data.xlsx - Data Summary.csv
+US_Pictures/                   # Cartella che contiene tutte le immagini grezze
+best_model.pth                 # Pesi del modello PyTorch salvato
+
+# 2. File di Output Generati (Possono essere grandi o rigenerati)
+data/                          # L'intera cartella 'data' (contiene app_data_cleaned.csv e Organized_Images)
+
+# 3. Cache, Log e Ambiente
+__pycache__/                   # Cache di Python
+.ipynb_checkpoints/            # Checkpoint dei Notebook
+.idea/                         # Configurazione PyCharm
+venv/                          # Ambiente virtuale (se ne usi uno)
+*.log                          # File di log
